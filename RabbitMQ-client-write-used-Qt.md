@@ -28,7 +28,3 @@ http://www.rabbitmq.com/getstarted.html
 2，connect之后 两个客户端就可以互发信息了。
 
 本文代码参考：https://github.com/RobinsonSir/qamqp
-
-
-本文源代码下载：
-
