@@ -18,14 +18,26 @@ http://www.rabbitmq.com/getstarted.html
 
 ![RabbitMQ Routing](http://img.blog.csdn.net/20170828224433105?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
-程序截图。
-![Client1](http://img.blog.csdn.net/20170828223515217?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
-
-![Client2](http://img.blog.csdn.net/20170828223532465?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+程序截图：
+![这里写图片描述](http://img.blog.csdn.net/20170829140721194?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
 说明：
-(1)，serverIP 为RabbitMQ server 的ip, port默认为5672  
-(2)，connect之后 两个客户端就可以互发信息了。
+1，serverIP 为RabbitMQ server 的ip, port默认为5672,
+2，connect之后 两个客户端就可以互发信息了。
+
+怎么启动server 官网有这么句话：Then just run the installer, rabbitmq-server-3.6.11.exe. It will set RabbitMQ up and running as a service, with a default configuration.
+
+安装完毕，应该是会自动启动RabbitMQ server服务的。
+
+RabbitMQ在15672端口上有个后台管理网页，默认登录名称与密码都为guest，在这里可已查看客户端与RabbitMQ server的连接情况。
+
+![这里写图片描述](http://img.blog.csdn.net/20170829140002600?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+
+参考：http://www.rabbitmq.com/install-windows.html 
+
+另外注意两个客户端的bindingkey与routingkey 设置：
+![这里写图片描述](http://img.blog.csdn.net/20170829140039196?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+
 
 本文代码参考：https://github.com/RobinsonSir/qamqp
 
