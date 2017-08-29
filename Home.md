@@ -25,8 +25,8 @@ http://www.rabbitmq.com/getstarted.html
 
 ![](http://img.blog.csdn.net/20170829140039196?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
-说明：
-1，serverIP 为RabbitMQ server 的ip, port默认为5672,
+说明：   
+1，serverIP 为RabbitMQ server 的ip, port默认为5672。
 2，connect之后 两个客户端就可以互发信息了。
 
 怎么启动server 官网有这么句话：Then just run the installer, rabbitmq-server-3.6.11.exe. It will set RabbitMQ up and running as a service, with a default configuration.
