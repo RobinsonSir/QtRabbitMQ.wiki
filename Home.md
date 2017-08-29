@@ -21,6 +21,9 @@ http://www.rabbitmq.com/getstarted.html
 程序截图：
 ![](http://img.blog.csdn.net/20170829140721194?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
+注意两个客户端的bindingkey与routingkey 设置：
+![](http://img.blog.csdn.net/20170829140039196?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+
 说明：
 1，serverIP 为RabbitMQ server 的ip, port默认为5672,
 2，connect之后 两个客户端就可以互发信息了。
@@ -34,9 +37,6 @@ RabbitMQ在15672端口上有个后台管理网页，默认登录名称与密码�
 ![](http://img.blog.csdn.net/20170829140002600?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
 参考：http://www.rabbitmq.com/install-windows.html 
-
-另外注意两个客户端的bindingkey与routingkey 设置：
-![](http://img.blog.csdn.net/20170829140039196?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
 
 本文代码参考：https://github.com/RobinsonSir/qamqp
