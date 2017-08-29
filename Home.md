@@ -16,7 +16,7 @@ http://www.rabbitmq.com/
 此客户端使用的RabbitMQ的Routing模式（type=direct），参考官网：
 http://www.rabbitmq.com/getstarted.html
 
-![RabbitMQ Routing](http://img.blog.csdn.net/20170828224433105?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
+![RabbitMQ](http://img.blog.csdn.net/20170829145936444?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
 
 程序截图：
 ![](http://img.blog.csdn.net/20170829140721194?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvemJjNDE1NzY2MzMx/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/SouthEast)
